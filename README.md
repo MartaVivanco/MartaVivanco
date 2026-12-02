@@ -14,3 +14,6 @@ I'm bilingual in English and Spanish, and I enjoy helping people in both languag
 ## Find me
 
 - LinkedIn: https://www.linkedin.com/in/marta-vivanco-48584171
+
+ <img width="208" height="58" alt="image" src="https://github.com/user-attachments/assets/a0f0b604-6d44-4da5-a9f7-ee9a0eab8a5e" />
+
